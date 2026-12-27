@@ -1,5 +1,7 @@
 # Farhan Labib: portfolio
 
+**Live demo:** [https://portfolio-lac-omega-lepimsczrp.vercel.app/](https://portfolio-lac-omega-lepimsczrp.vercel.app/)
+
 A full-stack portfolio: React + Tailwind CSS front end, Vercel-style serverless API, optional MongoDB.
 
 **Features:** live GitHub stats and repos, animated UI (typewriter, scroll progress, counters, project filters, Ctrl/Cmd+K command palette, dark/light theme), a working contact form, an admin dashboard (`/#/admin`) for reading messages and publishing write-ups (`/#/post/<slug>`).
@@ -41,3 +43,7 @@ npm run dev          # http://localhost:5173
 - Login and contact endpoints are rate limited (best effort, per serverless instance) and the contact form has a honeypot.
 - Write-ups render through a small markdown renderer that never injects raw HTML.
 - Never commit `.env`. It is gitignored.
+
+---
+
+[My portfolio](https://portfolio-lac-omega-lepimsczrp.vercel.app/) | [GitHub](https://github.com/NoobCrow) | [LinkedIn](https://linkedin.com/in/labibfarhan)
