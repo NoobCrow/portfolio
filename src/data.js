@@ -11,9 +11,9 @@ export const profile = {
   tryhackme: 'https://tryhackme.com/p/labibfarhan285',
   cv: '/Farhan_Labib_CV.pdf',
   tagline:
-    'Final-year CSE student at AUST focused on offensive security. I break web apps, servers and binaries in authorized labs, and build systems that are secure by design.',
+    'CSE graduate from AUST focused on offensive security. I break web apps, servers and binaries in authorized labs, and build systems that are secure by design.',
   summary:
-    'Final-year Computer Science and Engineering student at AUST (graduating Dec 2026) with hands-on practice in web application security (SQLi, XSS, CSRF, SSRF, XXE, JWT and API attacks on PortSwigger labs), authorized server pentesting on Kali Linux and Docker, and CTF reverse engineering. CTF finalist and NASA Space Apps Challenge 2026 Global Nominee. Seeking a Junior Penetration Tester or Cyber Security Analyst role, with a long-term goal in cybersecurity research.',
+    'Computer Science and Engineering graduate from AUST (Dec 2026) with hands-on practice in web application security (SQLi, XSS, CSRF, SSRF, XXE, JWT and API attacks on PortSwigger labs), authorized server pentesting on Kali Linux and Docker, and CTF reverse engineering. CTF finalist and NASA Space Apps Challenge 2026 Global Nominee. Seeking a Junior Penetration Tester or Cyber Security Analyst role, with a long-term goal in cybersecurity research.',
 }
 
 export const stats = [
@@ -224,7 +224,7 @@ export const education = [
   {
     degree: 'B.Sc. in Computer Science and Engineering',
     school: 'Ahsanullah University of Science and Technology (AUST), Dhaka',
-    period: 'Sep 2022 – Dec 2026 (expected)',
+    period: 'Sep 2022 – Dec 2026',
     note: 'CGPA 3.207',
   },
   {
